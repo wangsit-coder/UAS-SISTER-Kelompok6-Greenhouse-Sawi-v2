@@ -1,0 +1,6 @@
+2026-12-31 18:26:17 UJI 1 password salah: Bad user name or password
+2026-12-31 18:26:19 UJI 2 node2 publish ke cmd node1: Not authorized
+2026-12-31 18:26:23 UJI 3 kirim ke- 1 {"ctr": 1798716383116, "mode": "auto"}
+2026-12-31 18:26:23 UJI 3 balasan perangkat: {"event":"OK","ctr":1798716383116,"pump":true,"auto":true,"on":75,"off":90}
+2026-12-31 18:26:27 UJI 3 kirim ke- 2 {"ctr": 1798716383116, "mode": "auto"}
+2026-12-31 18:26:27 UJI 3 balasan perangkat: {"event":"REJECT_replay","ctr":1798716383116,"pump":true,"auto":true,"on":75,"off":90}
