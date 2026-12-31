@@ -1,0 +1,20 @@
+services:
+  influxdb:
+    image: influxdb:2.7
+    ports: ["127.0.0.1:8086:8086"]
+    environment:
+      DOCKER_INFLUXDB_INIT_MODE: setup
+      DOCKER_INFLUXDB_INIT_USERNAME: admin
+      DOCKER_INFLUXDB_INIT_PASSWORD: password-lokal-ganti
+      DOCKER_INFLUXDB_INIT_ORG: gh
+      DOCKER_INFLUXDB_INIT_BUCKET: sawi
+      DOCKER_INFLUXDB_INIT_RETENTION: 30d
+      DOCKER_INFLUXDB_INIT_ADMIN_TOKEN: token-lokal-ganti
+  grafana:
+    image: grafana/grafana:11.3.0
+    ports: ["127.0.0.1:3000:3000"]
+    volumes:
+      - ./config/grafana:/etc/grafana/provisioning
+      - grafana-data:/var/lib/grafana
+volumes:
+  grafana-data:

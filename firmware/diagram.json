@@ -1,0 +1,16 @@
+{ "version": 1,
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 0, "left": 0 },
+    { "type": "wokwi-potentiometer", "id": "pot", "top": -120, "left": -180 },
+    { "type": "wokwi-dht22", "id": "dht", "top": -140, "left": 180 },
+    { "type": "wokwi-relay-module", "id": "rly", "top": 80, "left": 200 },
+    { "type": "wokwi-led", "id": "led", "top": 200, "left": 180 }
+  ],
+  "connections": [
+    ["esp:TX0", "$serialMonitor:RX", "", []], ["esp:RX0", "$serialMonitor:TX", "", []],
+    ["pot:VCC", "esp:3V3", "red", []], ["pot:GND", "esp:GND.1", "black", []], ["pot:SIG", "esp:D34", "green", []],
+    ["dht:VCC", "esp:3V3", "red", []], ["dht:GND", "esp:GND.1", "black", []], ["dht:SDA", "esp:D15", "green", []],
+    ["rly:VCC", "esp:VIN", "red", []], ["rly:GND", "esp:GND.2", "black", []], ["rly:IN", "esp:D26", "blue", []],
+    ["led:A", "esp:D2", "yellow", []], ["led:C", "esp:GND.2", "black", []]
+  ]
+}

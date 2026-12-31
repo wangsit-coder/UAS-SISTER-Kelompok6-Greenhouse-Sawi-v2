@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+firmware/secrets.h
+tools/config.py
+data_lama/
