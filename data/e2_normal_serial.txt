@@ -1,0 +1,118 @@
+suhu=23.7/23.9 rh=37.9/40.2
+raw=14.8 filt=14.5 pompa=0 antrean=0
+{"event":"OK","ctr":1798729943123,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798729944649,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798729947834,"pump":false,"auto":false,"on":75,"off":90}
+suhu=23.9/23.9 rh=39.7/40.0
+raw=17.1 filt=15.0 pompa=0 antrean=0
+{"event":"OK","ctr":1798729950937,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798729954102,"pump":false,"auto":false,"on":75,"off":90}
+suhu=24.2/23.9 rh=43.5/40.9
+raw=16.9 filt=15.3 pompa=0 antrean=0
+{"event":"OK","ctr":1798729957255,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798729960395,"pump":false,"auto":false,"on":75,"off":90}
+suhu=24.0/24.0 rh=39.8/40.5
+raw=15.5 filt=15.1 pompa=0 antrean=0
+{"event":"OK","ctr":1798729963527,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798729966652,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798729969841,"pump":false,"auto":false,"on":75,"off":90}
+suhu=23.7/24.0 rh=40.6/40.3
+raw=17.5 filt=15.5 pompa=0 antrean=0
+{"event":"OK","ctr":1798729973010,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798729976104,"pump":false,"auto":false,"on":75,"off":90}
+suhu=23.9/23.9 rh=39.2/39.9
+raw=13.3 filt=15.4 pompa=0 antrean=0
+{"event":"OK","ctr":1798729979272,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798729982429,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798729985635,"pump":false,"auto":false,"on":75,"off":90}
+suhu=23.4/23.9 rh=34.2/39.5
+raw=14.9 filt=15.2 pompa=0 antrean=0
+{"event":"OK","ctr":1798729988710,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798729991795,"pump":false,"auto":false,"on":75,"off":90}
+suhu=23.7/23.8 rh=39.5/39.3
+raw=14.2 filt=15.4 pompa=0 antrean=0
+{"event":"OK","ctr":1798729994954,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798729998071,"pump":false,"auto":false,"on":75,"off":90}
+suhu=23.6/23.8 rh=38.3/39.2
+raw=14.1 filt=15.1 pompa=0 antrean=0
+{"event":"OK","ctr":1798730001291,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730004435,"pump":false,"auto":false,"on":75,"off":90}
+suhu=23.9/23.8 rh=38.8/39.2
+raw=16.0 filt=15.4 pompa=0 antrean=0
+{"event":"OK","ctr":1798730007533,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730010692,"pump":false,"auto":false,"on":75,"off":90}
+suhu=24.2/23.9 rh=37.5/39.1
+raw=15.2 filt=15.5 pompa=0 antrean=0
+{"event":"OK","ctr":1798730013852,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730017016,"pump":false,"auto":false,"on":75,"off":90}
+suhu=24.2/23.9 rh=41.0/39.2
+raw=14.2 filt=15.2 pompa=0 antrean=0
+{"event":"OK","ctr":1798730020191,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730023375,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730026512,"pump":false,"auto":false,"on":75,"off":90}
+suhu=23.7/23.8 rh=38.8/38.8
+raw=17.2 filt=15.2 pompa=0 antrean=0
+{"event":"OK","ctr":1798730029687,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730032875,"pump":false,"auto":false,"on":75,"off":90}
+suhu=23.7/23.8 rh=41.6/38.9
+raw=14.0 filt=15.1 pompa=0 antrean=0
+{"event":"OK","ctr":1798730035986,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730039087,"pump":false,"auto":false,"on":75,"off":90}
+suhu=24.0/23.8 rh=38.4/38.7
+raw=12.0 filt=14.5 pompa=1 antrean=0
+{"event":"OK","ctr":1798730042197,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730045343,"pump":true,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730048569,"pump":false,"auto":false,"on":75,"off":90}
+suhu=23.7/23.8 rh=37.6/38.6
+raw=13.6 filt=14.5 pompa=0 antrean=0
+{"event":"OK","ctr":1798730051651,"pump":true,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730054753,"pump":false,"auto":false,"on":75,"off":90}
+suhu=24.2/23.9 rh=38.8/39.0
+raw=10.3 filt=14.1 pompa=0 antrean=0
+{"event":"OK","ctr":1798730057875,"pump":true,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730061068,"pump":false,"auto":false,"on":75,"off":90}
+suhu=23.6/23.9 rh=40.5/39.1
+raw=15.5 filt=14.2 pompa=0 antrean=0
+{"event":"OK","ctr":1798730064210,"pump":true,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730067358,"pump":false,"auto":false,"on":75,"off":90}
+suhu=23.5/23.9 rh=39.0/39.2
+raw=14.4 filt=14.2 pompa=0 antrean=0
+{"event":"OK","ctr":1798730070493,"pump":true,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730073627,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730076844,"pump":true,"auto":false,"on":75,"off":90}
+suhu=23.5/23.8 rh=41.2/39.4
+raw=16.2 filt=14.3 pompa=1 antrean=0
+{"event":"OK","ctr":1798730079970,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730083095,"pump":true,"auto":false,"on":75,"off":90}
+suhu=23.5/23.8 rh=38.6/39.5
+raw=16.5 filt=14.4 pompa=1 antrean=0
+{"event":"OK","ctr":1798730086206,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730089401,"pump":true,"auto":false,"on":75,"off":90}
+suhu=23.9/23.8 rh=40.3/39.5
+raw=13.5 filt=14.3 pompa=1 antrean=0
+{"event":"OK","ctr":1798730092570,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730095696,"pump":true,"auto":false,"on":75,"off":90}
+suhu=24.0/23.8 rh=38.0/39.4
+raw=15.3 filt=14.1 pompa=1 antrean=0
+{"event":"OK","ctr":1798730098812,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730101901,"pump":true,"auto":false,"on":75,"off":90}
+suhu=24.6/23.9 rh=38.5/39.1
+raw=18.5 filt=14.6 pompa=1 antrean=0
+{"event":"OK","ctr":1798730105085,"pump":false,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730108270,"pump":true,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730111407,"pump":false,"auto":false,"on":75,"off":90}
+suhu=24.1/23.9 rh=38.9/39.1
+raw=16.1 filt=15.0 pompa=0 antrean=0
+{"event":"OK","ctr":1798730114602,"pump":true,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730117719,"pump":false,"auto":false,"on":75,"off":90}
+suhu=23.9/23.9 rh=42.8/39.7
+raw=18.1 filt=15.4 pompa=0 antrean=0
+{"event":"OK","ctr":1798730120913,"pump":true,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730124016,"pump":false,"auto":false,"on":75,"off":90}
+suhu=24.1/23.9 rh=37.3/39.5
+raw=12.7 filt=15.7 pompa=0 antrean=0
+{"event":"OK","ctr":1798730127185,"pump":true,"auto":false,"on":75,"off":90}
+{"event":"OK","ctr":1798730130339,"pump":false,"auto":false,"on":75,"off":90}
+suhu=24.0/23.9 rh=41.2/39.6
+raw=13.3 filt=15.5 pompa=0 antrean=0
+{"event":"OK","ctr":1798730133542,"pump":false,"auto":true,"on":75,"off":90}

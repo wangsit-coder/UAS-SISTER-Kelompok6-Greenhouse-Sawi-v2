@@ -14,6 +14,8 @@ def on_message(c, u, m):
     print(time.strftime("%H:%M:%S"), m.topic, text, flush=True)
     if m.topic.endswith("online") and text == "0":
         print("ALERT: node OFFLINE")
+    if m.topic.endswith("online"):
+        w.write(bucket=INFLUX["bucket"], record=Point("status").tag("node", "node1").field("online", int(text)))
     if not m.topic.endswith("telemetry"):
         return
     d = json.loads(text)
