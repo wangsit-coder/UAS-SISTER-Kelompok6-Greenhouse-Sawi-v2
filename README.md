@@ -1,4 +1,5 @@
-[![Video Presentasi](https://shields.io)](https://youtu.be/JwMWs2KtNt4)
+> [!IMPORTANT]
+> **Video Presentasi & Demo Kelompok 6:** [Tonton di YouTube](https://youtu.be/JwMWs2KtNt4)
 
 # Smart Greenhouse Sawi (MQTT)
 1. EMQX Serverless: user node1, node2, bridge, operator dan ACL (config/acl.md). CA disimpan ke config/ca.crt.
