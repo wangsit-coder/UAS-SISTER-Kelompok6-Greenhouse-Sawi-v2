@@ -14,4 +14,3 @@
 9. Keamanan: tools\security.py
 10. Offline: tools\cmd.py offline=150
 11. Grafik laporan: analysis\paper_figs.py
-12. Video Presentasi: https://youtu.be/JwMWs2KtNt4 
