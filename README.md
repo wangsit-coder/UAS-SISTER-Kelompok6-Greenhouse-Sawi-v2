@@ -1,4 +1,5 @@
 [![Video Presentasi](https://shields.io)](https://youtu.be/JwMWs2KtNt4)
+
 # Smart Greenhouse Sawi (MQTT)
 1. EMQX Serverless: user node1, node2, bridge, operator dan ACL (config/acl.md). CA disimpan ke config/ca.crt.
 2. Salin tools/config.example.py ke tools/config.py dan firmware/secrets.example.h ke secrets.h, lalu isi.
